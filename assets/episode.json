@@ -1,0 +1,330 @@
+{
+  "title": "The Knock in Room 7",
+  "genre": "original fiction",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+8%",
+  "shots": [
+    [
+      "clock",
+      "At exactly two thirteen every morning, someone knocked on the door of room seven.",
+      0.16
+    ],
+    [
+      "front",
+      "Three times.",
+      1.22,
+      "knock"
+    ],
+    [
+      "wake",
+      "But the hallway camera never showed anyone outside.",
+      0.12
+    ],
+    [
+      "walk",
+      "He'd checked in on Monday after a twelve-hour drive.",
+      0
+    ],
+    [
+      "handle",
+      "The clerk had handed him a key,",
+      0
+    ],
+    [
+      "enter",
+      "with a long red ribbon and a thin brass tag stamped seven.",
+      0.08
+    ],
+    [
+      "tag",
+      "He hung the key on the inside door handle so he wouldn’t lose it.",
+      0.08
+    ],
+    [
+      "rest",
+      "And every night, just as he drifted off...",
+      0.24
+    ],
+    [
+      "dark",
+      "Those same three knocks.",
+      1.16,
+      "knock"
+    ],
+    [
+      "phone",
+      "On Thursday, he pointed his phone at the door from inside the room.",
+      0.06
+    ],
+    [
+      "time",
+      "At two twelve, nothing moved.",
+      0.1
+    ],
+    [
+      "fan",
+      "Then the air conditioner clicked on.",
+      0.24,
+      "click"
+    ],
+    [
+      "air",
+      "Watch the bottom of the tag.",
+      0.26
+    ],
+    [
+      "swing",
+      "The air pushed it away from the door. Then it bounced back.",
+      1.18,
+      "knock"
+    ],
+    [
+      "pad",
+      "The next night, Leo slipped a folded towel behind the tag.",
+      0.1
+    ],
+    [
+      "again",
+      "Two thirteen. The fan kicked in.",
+      0.56,
+      "click"
+    ],
+    [
+      "quiet",
+      "This time, the tag hit the towel.",
+      0.55
+    ],
+    [
+      "sleep",
+      "And Leo slept right through it.",
+      0.55
+    ]
+  ],
+  "security": [
+    "wake"
+  ],
+  "cuts": {
+    "walk": [
+      [
+        0.63,
+        "actor",
+        4,
+        59
+      ],
+      [
+        1,
+        "actor",
+        70,
+        100
+      ]
+    ],
+    "handle": [
+      [
+        1,
+        "desk",
+        0,
+        43
+      ]
+    ],
+    "enter": [
+      [
+        0.4,
+        "tag",
+        8,
+        40
+      ],
+      [
+        1,
+        "tag",
+        41,
+        80
+      ]
+    ],
+    "tag": [
+      [
+        0.6,
+        "actor",
+        103,
+        156
+      ],
+      [
+        1,
+        "actor",
+        157,
+        201
+      ]
+    ],
+    "rest": [
+      [
+        0.58,
+        "actor",
+        205,
+        257
+      ],
+      [
+        1,
+        "actor",
+        275,
+        307
+      ]
+    ],
+    "dark": [
+      [
+        0.37,
+        "dark",
+        0,
+        24
+      ],
+      [
+        1,
+        "reaction",
+        3,
+        49
+      ]
+    ],
+    "sleep": [
+      [
+        1,
+        "actor",
+        268,
+        312
+      ]
+    ],
+    "front": [
+      [
+        1,
+        "front",
+        0,
+        54
+      ]
+    ],
+    "phone": [
+      [
+        1,
+        "phone",
+        0,
+        85
+      ]
+    ]
+  },
+  "renderers": [
+    "mystery.py",
+    "reaction.py",
+    "desk.py"
+  ],
+  "phrases": {
+    "clock": [
+      "At exactly",
+      "two thirteen",
+      "every morning,",
+      "someone knocked",
+      "on the door",
+      "of room seven."
+    ],
+    "front": [
+      "Three times."
+    ],
+    "wake": [
+      "But the",
+      "hallway camera",
+      "never showed",
+      "anyone outside."
+    ],
+    "walk": [
+      "He'd checked in",
+      "on Monday",
+      "after a",
+      "twelve-hour drive."
+    ],
+    "handle": [
+      "The clerk",
+      "had handed him",
+      "a key,"
+    ],
+    "enter": [
+      "with a long",
+      "red ribbon",
+      "and a thin",
+      "brass tag",
+      "stamped seven."
+    ],
+    "tag": [
+      "He hung the key",
+      "on the inside",
+      "door handle",
+      "so he wouldn’t",
+      "lose it."
+    ],
+    "rest": [
+      "And every night,",
+      "just as he",
+      "drifted off…"
+    ],
+    "dark": [
+      "Those same",
+      "three knocks."
+    ],
+    "phone": [
+      "On Thursday,",
+      "he pointed",
+      "his phone",
+      "at the door",
+      "from inside",
+      "the room."
+    ],
+    "time": [
+      "At two twelve,",
+      "nothing moved."
+    ],
+    "fan": [
+      "Then the",
+      "air conditioner",
+      "clicked on."
+    ],
+    "air": [
+      "Watch the bottom",
+      "of the tag."
+    ],
+    "swing": [
+      "The air pushed it",
+      "away from",
+      "the door.",
+      "Then it",
+      "bounced back."
+    ],
+    "pad": [
+      "The next night,",
+      "Leo slipped",
+      "a folded towel",
+      "behind the tag."
+    ],
+    "again": [
+      "Two thirteen.",
+      "The fan",
+      "kicked in."
+    ],
+    "quiet": [
+      "This time,",
+      "the tag hit",
+      "the towel."
+    ],
+    "sleep": [
+      "And Leo slept",
+      "right through it."
+    ]
+  },
+  "textY": {
+    "air": 1022,
+    "enter": 1020,
+    "pad": 1010,
+    "quiet": 1010
+  },
+  "music": {
+    "file": "underscore.wav",
+    "relative_db": -17,
+    "duck_db": 10,
+    "quiet_shots": [
+      "quiet"
+    ]
+  }
+}

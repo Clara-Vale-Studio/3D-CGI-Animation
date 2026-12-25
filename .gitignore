@@ -1,0 +1,7 @@
+.venv/
+node_modules/
+*.glb
+*.blend*
+__pycache__/
+projects/
+.DS_Store

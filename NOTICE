@@ -1,0 +1,8 @@
+3D CGI Animation by Clara Vale Studio
+Original project code is provided under Apache-2.0. This repository does not include the third-party GLB files, or grant rights to them. Setup retrieves them from the following upstream projects for the user's local demo.
+Avatar sample from Ready Player Me Visage
+https://github.com/readyplayerme/visage/tree/adf92f2c8abf0934e35bf8976904b0967b40ffff
+Animation by Ready Player Me OÜ, used with the matching Ready Player Me avatar only.
+https://github.com/readyplayerme/animation-library/blob/master/LICENSE.md
+Do not redistribute the downloaded animation or projects containing the animation data without the required permission. Review upstream terms before publication or replacing the avatar.
+The sample uses Edge TTS narration and an original Sound instrumental cue. New narration uses the Microsoft online service. Service and dependency terms remain applicable.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D CGI Animation"
+  short_description: "Make game-style 3D mystery shorts and visual explainers"
+  default_prompt: "Use $3d-cgi-animation to turn my idea into a short narrated vertical film with an original Blender scene, a visible clue, and a satisfying payoff."
